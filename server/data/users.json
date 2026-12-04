@@ -1,0 +1,38 @@
+[
+  {
+    "id": "c5b13092-da95-4817-bada-51e82061484f",
+    "name": "LoL",
+    "email": "zerowanlord@gmail.com",
+    "passwordHash": "$2a$12$96D8Uw5vj2G9G6BujBg0z.LjD2Wpm6.qIH6sPoEiUzry8azfSJab.",
+    "xp": 170,
+    "wins": 1,
+    "level": 1
+  },
+  {
+    "id": "d0b59a51-67f3-4286-81d2-6578c2b1904e",
+    "name": "kljiojkjklj",
+    "email": "zerowanlolijklkjlrd@gmail.com",
+    "passwordHash": "$2a$12$X37th8CA9JEc44kkqP.MheuJxgXVWJ/tb79vMgWm48.zNabrAi3eO",
+    "xp": 0,
+    "wins": 0,
+    "level": 1
+  },
+  {
+    "id": "dec9f10a-b887-47f6-9d5c-4f4b90ea7649",
+    "name": "andrey",
+    "email": "lordldldldldl@gmail.com",
+    "passwordHash": "$2a$12$xsKQeng9xTe78U1sP4MsM.fpxu4wLwlFzQKgAvrA0p/GcegFlH4O6",
+    "xp": 0,
+    "wins": 0,
+    "level": 1
+  },
+  {
+    "id": "f7b6350c-4a8a-4e4e-b72d-808c96ea3e4e",
+    "name": "321qwsqwdqw",
+    "email": "lordldldlsasddldl@gmail.com",
+    "passwordHash": "$2a$12$ATtK1y7qel2/7813nWDure/fCWTro6zhxwZYX2nmo4XXRMR6l6qx.",
+    "xp": 275,
+    "wins": 1,
+    "level": 2
+  }
+]

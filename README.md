@@ -17,18 +17,15 @@ NOX: Tactical Cards
 Запуск
 Из корневой папки проекта:
 
-```bash
 npm install
 npm run dev
-```
 
 Откройте адрес Vite, обычно http://localhost:5173.
 Сервер API работает на http://localhost:3001.
 
 Для production-сборки клиента:
-```bash
+
 npm run build
-```
 
 Первый вход
 Создайте аккаунт через экран регистрации. Пароли хешируются `bcryptjs`.

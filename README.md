@@ -34,11 +34,11 @@ JWT хранится в localStorage только для учебного MVP. �
 валидацию запросов, CSRF-защиту и резервное копирование.
 
 Архитектура
-- `client/src/game` — чистая игровая логика и ИИ.
-- `client/src/components` — UI-компоненты.
-- `client/src/pages` — экраны приложения.
-- `client/src/services` — API-клиент.
-- `server/src` — авторизация и API.
+- client/src/game — чистая игровая логика и ИИ.
+- client/src/components — UI-компоненты.
+- client/src/pages — экраны приложения.
+- client/src/services — API-клиент.
+- server/src — авторизация и API.
 
 Игровые правила MVP
 У игрока и ИИ по 20 здоровья. В начале хода энергия увеличивается на 1 (максимум 10).
@@ -49,9 +49,9 @@ JWT хранится в localStorage только для учебного MVP. �
 
 Учебный подход
 В исходниках оставлены русскоязычные комментарии. Рекомендуемый порядок изучения:
-1. `game/types.ts` — модели данных и union-типы.
-2. `game/ai.ts` — оценка действий противника.
-3. `game/engine.ts` — правила матча.
-4. `components/CardView.tsx` — компонент карты.
-5. `pages/GamePage.tsx` — связывание интерфейса и игрового движка.
-6. `server/src/index.js` — API и авторизация.
+1. game/types.ts — модели данных и union-типы.
+2. game/ai.ts — оценка действий противника.
+3. game/engine.ts — правила матча.
+4. components/CardView.tsx — компонент карты.
+5. pages/GamePage.tsx — связывание интерфейса и игрового движка.
+6. server/src/index.js — API и авторизация.

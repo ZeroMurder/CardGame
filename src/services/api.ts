@@ -28,7 +28,7 @@ const TOKEN_KEY = "nox_token";
 const USER_DB_KEY = "nox_mock_users_db";
 
 // Проверяем, запущены ли мы на GitHub Pages (production)
-const IS_PROD = import.meta.env.PROD; 
+const IS_PROD = "import.meta.env.PROD"; 
 const REAL_API_URL = "http://localhost:5000/api"; // Если запустишь сервер локально
 
 // ─── Утилиты для Mock-API ──────────────────────────────────────────────────

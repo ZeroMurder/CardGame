@@ -1,10 +1,8 @@
 // pages/GamePage.tsx
 import { useEffect, useMemo, useState } from "react";
-
 import CardView from "../components/CardView";
 import CampaignPage from "./CampaignPage";
 import { AI_CHAT, drainAiChat, type AiChatLine } from "../game/ai";
-
 import {
   ArrowRight,
   BookOpen,
@@ -14,11 +12,11 @@ import {
   Swords,
   Trophy,
 } from "lucide-react";
-
 import { CARDS } from "../game/cards";
 import { createMatch, endPlayerTurn, playPlayerCard } from "../game/engine";
 import { ALL_LEVELS, getLevel } from "../game/campaign";
 import { PASSIVES, winCoinBonus } from "../game/passives";
+import ReviewsPage from "./ReviewsPage";
 
 import type {
   CampaignProgress,
@@ -43,7 +41,6 @@ const MAX_DECK_SIZE = 20;
 const MAX_STARTER_CARDS = 2;
 const XP_PER_LEVEL = 200;
 const PROGRESS_KEY = "nox_campaign_progress";
-
 const NAV_ITEMS = [
   { id: "home", label: "Главная" },
   { id: "campaign", label: "Кампания" },
@@ -54,7 +51,6 @@ const NAV_ITEMS = [
   { id: "archive", label: "Архив" },
   { id: "ranking", label: "Рейтинг" },
 ] as const;
-
 const MILESTONES = [
   "Первый призыв",
   "Охотник на тени",
@@ -62,7 +58,6 @@ const MILESTONES = [
   "Повелитель арены",
   "Легенда NOX",
 ];
-
 const ARCHIVE_ENTRIES = [
   {
     id: "nox-origin",
@@ -85,7 +80,6 @@ const ARCHIVE_ENTRIES = [
     text: "Война теней началась, когда Владыка Теней попытался поглотить энергию всех призывателей. Игрок сражается на стороне сопротивления.",
   },
 ];
-
 const RANKING = [
   { place: 1, name: "Shadowborn", wins: 148, level: 27 },
   { place: 2, name: "AshenKing", wins: 132, level: 24 },

@@ -1,8 +1,7 @@
 // src/services/api.ts
 // ============================================================================
-// API-клиент. В dev-режиме (локально) может ходить на реальный сервер.
-// В production (на GitHub Pages) работает как Mock-API через localStorage,
-// потому что GitHub Pages не поддерживает бэкенд.
+// API-клиент. В dev-режиме может ходить на реальный сервер.
+// В production (на GitHub Pages) работает как Mock-API через localStorage.
 // ============================================================================
 
 export interface UserProfile {
@@ -23,13 +22,12 @@ interface ProgressResponse {
   user: UserProfile;
 }
 
-// Ключи для localStorage
 const TOKEN_KEY = "nox_token";
 const USER_DB_KEY = "nox_mock_users_db";
 
-// Проверяем, запущены ли мы на GitHub Pages (production)
-const IS_PROD = "import.meta.env.PROD"; 
-const REAL_API_URL = "http://localhost:5000/api"; // Если запустишь сервер локально
+// Проверяем, запущены ли мы на GitHub Pages (production build)
+const IS_PROD = import.meta.env.PROD; 
+const REAL_API_URL = "http://localhost:5000/api";
 
 // ─── Утилиты для Mock-API ──────────────────────────────────────────────────
 
@@ -72,7 +70,7 @@ export const api = {
       return { token: `mock-${newUser.id}`, user: newUser };
     }
 
-    // Реальный запрос к серверу (для локальной разработки)
+    // Реальный запрос (если запускаешь локально с сервером)
     const res = await fetch(`${REAL_API_URL}/auth/register`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -132,14 +130,12 @@ export const api = {
       const userId = token.replace("mock-", "");
       const users = getMockUsers();
       
-      // Ищем юзера по ID во всей "базе данных"
       let updatedUser: UserProfile | null = null;
       for (const email of Object.keys(users)) {
         if (users[email].profile.id === userId) {
           const u = users[email].profile;
           u.xp += xp;
           u.wins += wins;
-          // Логика повышения уровня (каждые 200 XP)
           const newLevel = Math.floor(u.xp / 200) + 1;
           if (newLevel > u.level) u.level = newLevel;
 

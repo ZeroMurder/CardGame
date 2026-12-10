@@ -1352,3 +1352,23 @@ svg{ max-width:100% }
     min-height:100dvh;
   }
 }
+.auth-panel label{ display:block; margin:16px 0 }
+.auth-panel [role="alert"]{
+  display:block;
+  margin-top:6px;
+  font-size:11px;
+  color:#f0a0a0;
+  letter-spacing:.2px;
+}
+.auth-panel .strength{
+  display:flex;
+  gap:4px;
+  margin-top:8px;
+}
+.auth-panel .strength i{
+  flex:1;
+  height:3px;
+  background:#2c2a38;
+  transition:background .18s;
+}
+.auth-panel .strength i.on{ background:var(--gold) }

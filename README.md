@@ -1,9 +1,9 @@
 CardM: Tactical Cards
 
-React:  https://img.shields.io/badge/React-18-blue?logo=react
-Typescript: https://img.shields.io/badge/TypeScript-strict-blue?logo=typescript
-Vite: https://img.shields.io/badge/Vite-6-purple?logo=vite
-Github-page: https://img.shields.io/badge/Deploy-GitHub%20Pages-success?logo=github
+React:  https://img.shields.io/badge/React-18-blue?logo=react\n
+Typescript: https://img.shields.io/badge/TypeScript-strict-blue?logo=typescript\n
+Vite: https://img.shields.io/badge/Vite-6-purple?logo=vite\n
+Github-page: https://img.shields.io/badge/Deploy-GitHub%20Pages-success?logo=github\n
 
 Cardm Tactical Cards — это полноценная браузерная коллекционная карточная игра (CCG) с глубокой тактической системой, одиночной кампанией и противником на базе искусственного интеллекта. Проект разработан как полностью автономное клиентское приложение, не требующее сложной серверной инфраструктуры.
 

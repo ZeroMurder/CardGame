@@ -39,7 +39,7 @@ export default function App() {
   if (loading) {
     return (
       <div className="loading-screen">
-        NOX<span>GATE OPENS</span>
+        CardM<span>GATE OPENS</span>
         <small>Awaiting summoner…</small>
       </div>
     );
